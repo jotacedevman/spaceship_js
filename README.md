@@ -2,12 +2,7 @@
 
 > Um game simples em Javascript/P5.js de espaço-naves no estilo de Shoot 'em up.
 
-[//]: # ( ![Status do Projeto](https://shields.io) )
-[//]: # ( ![Versão](https://shields.io) )
-
 [![License](https://shields.io)](LICENSE)
-
-
 
 ## 📋 Índice
 
@@ -24,8 +19,6 @@
 ## 💻 Sobre o Projeto
 
 Um game simples de naves feito para explorar as capacidades da linguagem Javascript usando POO, além de testar as possibilidades da biblioteca P5.js para jogos 2D.
-
-[//]: # ( ![Demonstração do Projeto](https://placeholder.com) )
 
 ---
 
