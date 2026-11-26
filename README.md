@@ -2,7 +2,7 @@
 
 > Um game simples em Javascript/P5.js de espaço-naves no estilo de Shoot 'em up.
 
-[![License](https://shields.io)](LICENSE)
+![License](https://img.shields.io/badge/License-CC0-green)
 
 ## 📋 Índice
 
